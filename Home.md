@@ -41,7 +41,7 @@ automatically.
 
 **From a zip file**
 
-1. Download the zip from the [releases page](https://github.com/KlausAgerskov/Esri-picture-function/releases).
+1. Download the zip from the [releases page](https://github.com/KlausAgerskov/Esri_picture_function/releases).
 2. *Plugins → Manage and Install Plugins → Install from ZIP*.
 
 After installation the plugin adds a toolbar with two buttons: the picture
