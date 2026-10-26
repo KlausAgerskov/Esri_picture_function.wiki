@@ -295,7 +295,7 @@ More details are in the QGIS message log, under the **Esri Pictures** tab
 ## Reporting issues and contributing
 
 Report bugs and suggestions in the
-[issue tracker](https://github.com/KlausAgerskov/esri-picture-function/issues).
+[issue tracker](https://github.com/KlausAgerskov/Esri_picture_function/issues).
 Please include:
 
 - your QGIS version and operating system,
@@ -313,5 +313,5 @@ QGIS 3.40 and QGIS 4 — use fully qualified enums such as
 
 Copyright © 2026 Klaus Agerskov.
 Released under the GNU General Public License, version 3. See
-[LICENSE](https://github.com/KlausAgerskov/esri-picture-function/blob/main/LICENSE).
+[LICENSE](https://github.com/KlausAgerskov/Esri_picture_function/blob/main/LICENSE).
 
